@@ -1,0 +1,1091 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>پاپیون | دعوت‌نامه دیجیتال</title>
+
+    <!-- Vazirmatn Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="dc-header" id="top">
+
+        <div class="dc-header__container">
+
+            <!-- Logo -->
+
+            <a href="#top" class="dc-header__logo">
+
+                <img
+                    src="logo/logo.png"
+                    alt="لوگوی پاپیون"
+                >
+
+            </a>
+
+
+            <!-- Mobile Hamburger -->
+
+            <button
+                class="dc-header__toggle"
+                type="button"
+                aria-label="باز کردن پنل تماس"
+                aria-expanded="false"
+                aria-controls="dc-contact-drawer"
+            >
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+
+            <!-- Desktop Navigation -->
+
+            <nav class="dc-header__navigation">
+
+                <ul class="dc-header__menu">
+
+                    <li>
+                        <a href="#" class="dc-header__link">
+                            کاتالوگ
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="dc-header__link">
+                            مطالب مفید
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="dc-header__link">
+                            نظرات
+                        </a>
+                    </li>
+
+                    <li>
+                        <a
+                            href="#"
+                            class="dc-header__link dc-header__contact-trigger"
+                        >
+                            تماس با ما
+                        </a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= OVERLAY ================= -->
+
+    <div
+        class="dc-contact-overlay"
+        id="dc-contact-overlay"
+    ></div>
+
+
+    <!-- ================= CONTACT DRAWER ================= -->
+
+    <aside
+        class="dc-contact-drawer"
+        id="dc-contact-drawer"
+        aria-hidden="true"
+        aria-labelledby="dc-contact-title"
+    >
+
+        <div class="dc-contact-drawer__inner">
+
+            <!-- Close Button -->
+
+            <button
+                class="dc-contact-drawer__close"
+                type="button"
+                aria-label="بستن پنل"
+            >
+                &times;
+            </button>
+
+
+            <!-- Contact Title -->
+
+            <h2
+                class="dc-contact-drawer__title"
+                id="dc-contact-title"
+            >
+                درخواست خود را ثبت کنید
+                یا با ما در ارتباط باشید
+            </h2>
+
+
+            <!-- Quick Contact Links -->
+
+            <div class="dc-contact-drawer__quick-links">
+
+                <a
+                    href="#"
+                    class="dc-contact-drawer__quick-link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    Telegram
+                </a>
+
+                <a
+                    href="#"
+                    class="dc-contact-drawer__quick-link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    WhatsApp
+                </a>
+
+            </div>
+
+
+            <!-- Contact Form -->
+
+            <form
+                class="dc-contact-form"
+                id="dc-contact-form"
+            >
+
+                <!-- Full Name -->
+
+                <div class="dc-contact-form__field">
+
+                    <input
+                        type="text"
+                        id="dc-contact-name"
+                        name="name"
+                        placeholder="نام و نام خانوادگی"
+                        autocomplete="name"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- Template Name -->
+
+                <div class="dc-contact-form__field">
+
+                    <input
+                        type="text"
+                        id="dc-contact-template"
+                        name="template"
+                        placeholder="نام طرح دعوت‌نامه"
+                    >
+
+                </div>
+
+
+                <!-- Phone Number -->
+
+                <div class="dc-contact-form__field dc-contact-form__phone">
+
+                    <span class="dc-contact-form__country-code">
+                        +98
+                    </span>
+
+                    <input
+                        type="tel"
+                        id="dc-contact-phone"
+                        name="phone"
+                        placeholder="شماره تلفن همراه"
+                        autocomplete="tel"
+                        inputmode="tel"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- Contact Method -->
+
+                <div class="dc-contact-form__methods">
+
+                    <p class="dc-contact-form__methods-title">
+                        روش ارتباطی خود را انتخاب کنید
+                    </p>
+
+
+                    <label class="dc-contact-form__checkbox">
+
+                        <input
+                            type="checkbox"
+                            name="contactMethod"
+                            value="Telegram"
+                        >
+
+                        <span class="dc-contact-form__checkmark"></span>
+
+                        <span>Telegram</span>
+
+                    </label>
+
+
+                    <label class="dc-contact-form__checkbox">
+
+                        <input
+                            type="checkbox"
+                            name="contactMethod"
+                            value="WhatsApp"
+                        >
+
+                        <span class="dc-contact-form__checkmark"></span>
+
+                        <span>WhatsApp</span>
+
+                    </label>
+
+                </div>
+
+
+                <!-- Privacy Agreement -->
+
+                <label class="dc-contact-form__privacy">
+
+                    <input
+                        type="checkbox"
+                        name="privacy"
+                        required
+                    >
+
+                    <span class="dc-contact-form__privacy-text">
+                        با ارسال فرم، با
+                        <a href="#" target="_blank">
+                            سیاست حفظ حریم خصوصی
+                        </a>
+                        موافقت می‌کنید.
+                    </span>
+
+                </label>
+
+
+                <!-- Submit Button -->
+
+                <button
+                    type="submit"
+                    class="dc-contact-form__submit"
+                >
+                    ارسال درخواست
+                </button>
+
+
+                <!-- Form Message -->
+
+                <p
+                    class="dc-contact-form__message"
+                    id="dc-contact-message"
+                    aria-live="polite"
+                ></p>
+
+            </form>
+
+        </div>
+
+    </aside>
+
+    
+<!-- =========================================
+     PAPION SHOWCASE SECTION
+========================================= -->
+
+<section class="papion-showcase" id="papion-showcase">
+
+    <div class="papion-showcase__container">
+
+        <!-- SECTION INTRODUCTION -->
+
+        <div class="papion-showcase__intro">
+
+            <div class="papion-showcase__heading">
+
+                <h1>
+                    ما دعوت‌نامه‌های الکترونیکی 
+                    <br>
+                    ایجاد می‌کنیم
+                </h1>
+
+            </div>
+
+            <div class="papion-showcase__description">
+
+                <p>
+                    طرح ما بر اساس روندهای معاصر و مفاهیم متفکرانه است.
+                    <br>
+                    هدف ما آسان کردن فرایند برنامه‌ریزی مراسم‌های شماست.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- INVITATION CAROUSEL -->
+
+        <div class="papion-carousel">
+
+            <div class="papion-carousel__viewport">
+
+                <div class="papion-carousel__track">
+
+
+                    <a href="#" class="papion-carousel__card">
+
+                        <img src="images/card-1.jpg" alt="دعوت‌نامه شماره یک">
+
+                    </a>
+
+
+                    <a href="#" class="papion-carousel__card">
+
+                        <img src="images/card-2.jpg" alt="دعوت‌نامه شماره دو">
+
+                    </a>
+
+
+                    <a href="#" class="papion-carousel__card">
+
+                        <img src="images/card-3.jpg" alt="دعوت‌نامه شماره سه">
+
+                    </a>
+
+
+                    <a href="#" class="papion-carousel__card">
+
+                        <img src="images/card-4.jpg" alt="دعوت‌نامه شماره چهار">
+
+                    </a>
+
+
+                    <a href="#" class="papion-carousel__card">
+
+                        <img src="images/card-5.jpg" alt="دعوت‌نامه شماره پنج">
+
+                    </a>
+
+
+                    <a href="#" class="papion-carousel__card">
+
+                        <img src="images/card-6.jpg" alt="دعوت‌نامه شماره شش">
+
+                    </a>
+
+
+                    <a href="#" class="papion-carousel__card">
+
+                        <img src="images/card-7.jpg" alt="دعوت‌نامه شماره هفت">
+
+                    </a>
+
+
+                    <a href="#" class="papion-carousel__card">
+
+                        <img src="images/card-8.jpg" alt="دعوت‌نامه شماره هشت">
+
+                    </a>
+
+
+                </div>
+
+            </div>
+
+
+            <!-- CAROUSEL CONTROLS -->
+
+            <div class="papion-carousel__controls">
+
+                <button
+                    class="papion-carousel__arrow papion-carousel__arrow--prev"
+                    type="button"
+                    aria-label="کارت قبلی"
+                >
+                    &#8592;
+                </button>
+
+                <button
+                    class="papion-carousel__arrow papion-carousel__arrow--next"
+                    type="button"
+                    aria-label="کارت بعدی"
+                >
+                    &#8594;
+                </button>
+
+            </div>
+
+
+            <!-- CATALOG BUTTON -->
+
+            <a href="#" class="papion-showcase__catalog">
+                کاتالوگ
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- END PAPION SHOWCASE -->
+
+
+<!-- =========================================
+     PAPION SERVICES SECTION
+========================================= -->
+
+<section class="papion-services" dir="rtl">
+
+    <div class="papion-services__container">
+
+        <!-- RIGHT: INTRODUCTION -->
+
+        <div class="papion-services__intro">
+
+            <h2 class="papion-services__title">
+                خدمات ما
+            </h2>
+
+            <p class="papion-services__description">
+                هر دعوت‌نامه متناسب با نیازهای خاص شما طراحی می‌شود.
+            </p>
+
+            <p class="papion-services__subtitle">
+                اجازه دهید از مهمانانتان با سبک و اصالت پذیرایی کنیم.
+            </p>
+
+        </div>
+
+
+        <!-- CENTER: CATEGORY BUTTONS -->
+
+        <div class="papion-services__categories">
+
+            <button type="button" class="papion-services__category">
+                عروسی
+            </button>
+
+            <button type="button" class="papion-services__category">
+                تعیین جنسیت
+            </button>
+
+            <button type="button" class="papion-services__category">
+                تولد
+            </button>
+
+            <button type="button" class="papion-services__category">
+                کارت پستال‌ها
+            </button>
+
+            <button type="button" class="papion-services__category">
+                رویدادها
+            </button>
+
+            <button type="button" class="papion-services__category">
+                سایر
+            </button>
+
+        </div>
+
+
+        <!-- LEFT: CUSTOM DESIGN CARD -->
+
+        <div class="papion-services__custom">
+
+            <div class="papion-services__custom-content">
+
+                <h3 class="papion-services__custom-title">
+                    طراحی سفارشی
+                </h3>
+
+                <p class="papion-services__custom-description">
+                    بیایید با هم چیز واقعاً بی‌نظیری خلق کنیم.
+                </p>
+
+            </div>
+
+            <button
+                type="button"
+                class="papion-services__order"
+                id="papion-custom-order"
+            >
+                ثبت سفارش
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================================
+     END PAPION SERVICES SECTION
+========================================= -->
+
+
+<!-- =========================================
+     PAPION WORK PROCESS SECTION
+========================================= -->
+
+<section class="papion-process" dir="rtl">
+
+    <div class="papion-process__container">
+
+        <!-- SECTION TITLE -->
+
+        <div class="papion-process__intro">
+
+            <h2 class="papion-process__main-title">
+                مراحل انجام سفارش
+            </h2>
+
+        </div>
+
+
+        <!-- PROCESS CARDS -->
+
+        <div class="papion-process__grid">
+
+            <!-- STEP 01 -->
+
+            <article class="papion-process__card">
+
+                <div class="papion-process__card-header">
+                    <span class="papion-process__number">{01}</span>
+                    <h3>انتخاب طرح</h3>
+                </div>
+
+                <p>
+                    از کاتالوگ ما یک دعوت‌نامه انتخاب کنید
+                    یا درخواست طراحی اختصاصی خود را ثبت کنید.
+                </p>
+
+            </article>
+
+
+            <!-- STEP 02 -->
+
+            <article class="papion-process__card">
+
+                <div class="papion-process__card-header">
+                    <span class="papion-process__number">{02}</span>
+                    <h3>تکمیل اطلاعات</h3>
+                </div>
+
+                <p>
+                    اطلاعات مراسم، مشخصات عروس و داماد
+                    و جزئیات موردنیاز را برای ما ارسال کنید.
+                </p>
+
+            </article>
+
+
+            <!-- STEP 03 -->
+
+            <article class="papion-process__card">
+
+                <div class="papion-process__card-header">
+                    <span class="papion-process__number">{03}</span>
+                    <h3>طراحی و تأیید</h3>
+                </div>
+
+                <p>
+                    پیش‌نمایش دعوت‌نامه را آماده می‌کنیم
+                    و برای تأیید شما ارسال می‌کنیم.
+                    تغییرات لازم را انجام داده و نسخه نهایی را تأیید می‌کنیم.
+                </p>
+
+            </article>
+
+
+            <!-- STEP 04 -->
+
+            <article class="papion-process__card papion-process__card--final">
+
+                <div class="papion-process__card-header">
+                    <span class="papion-process__number">{04}</span>
+                    <h3>تحویل و پرداخت</h3>
+                </div>
+
+                <p>
+                    پس از تأیید نهایی و تسویه سفارش،
+                    دعوت‌نامه شما آماده است و می‌توانید
+                    آن را برای مهمانانتان ارسال کنید.
+                </p>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================================
+     END PAPION WORK PROCESS SECTION
+========================================= -->
+
+
+<!-- =========================================
+     PAPION FAQ SECTION
+========================================= -->
+
+<section class="papion-faq" dir="rtl">
+
+    <div class="papion-faq__container">
+
+        <!-- SECTION TITLE -->
+
+        <div class="papion-faq__intro">
+            <h2 class="papion-faq__title">
+                سوالات متداول
+            </h2>
+        </div>
+
+
+        <!-- FAQ ACCORDION -->
+
+        <div class="papion-faq__list">
+
+            <!-- QUESTION 01 -->
+
+            <div class="papion-faq__item">
+
+                <button
+                    class="papion-faq__question"
+                    type="button"
+                    aria-expanded="false"
+                >
+                    <span>سایت دعوت‌نامه تا چه مدت معتبر خواهد بود؟</span>
+                    <span class="papion-faq__icon" aria-hidden="true">+</span>
+                </button>
+
+                <div class="papion-faq__answer">
+                    <div class="papion-faq__answer-inner">
+                        <p>
+                            دعوت‌نامه وب‌سایت تا تاریخ جشن شما و همچنین
+                            شش ماه پس از برگزاری مراسم معتبر خواهد بود.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- QUESTION 02 -->
+
+            <div class="papion-faq__item">
+
+                <button
+                    class="papion-faq__question"
+                    type="button"
+                    aria-expanded="false"
+                >
+                    <span>زمان آماده‌سازی دعوت‌نامه چقدر است؟</span>
+                    <span class="papion-faq__icon" aria-hidden="true">+</span>
+                </button>
+
+                <div class="papion-faq__answer">
+                    <div class="papion-faq__answer-inner">
+                        <p>
+                            تأیید و ایجاد طرح‌بندی ۳ تا ۲۴ ساعت طول می‌کشد.
+                            طرح‌های سفارشی می‌توانند ۱ تا ۳ روز طول بکشند.
+                            بازه زمانی از زمان ارائه تمام اطلاعات شروع می‌شود.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- QUESTION 03 -->
+
+            <div class="papion-faq__item">
+
+                <button
+                    class="papion-faq__question"
+                    type="button"
+                    aria-expanded="false"
+                >
+                    <span>پاسخ‌های پرسش‌نامه مهمانان چگونه و به کجا ارسال می‌شوند؟</span>
+                    <span class="papion-faq__icon" aria-hidden="true">+</span>
+                </button>
+
+                <div class="papion-faq__answer">
+                    <div class="papion-faq__answer-inner">
+
+                        <p>
+                            شما می‌توانید یکی از گزینه‌های مناسب برای دریافت
+                            پاسخ از پرسش‌نامه مهمان را انتخاب کنید:
+                        </p>
+
+                        <ul>
+                            <li>
+                                <strong>گوگل شیت:</strong>
+                                ما لینکی برای دسترسی به صفحه اطلاعات در اختیار
+                                شما قرار می‌دهیم تا بتوانید پاسخ مهمانان را به
+                                صورت آنی پیگیری کنید. می‌توانید در هر زمان صفحه
+                                اطلاعات را مشاهده و اطلاعات به‌روز را بررسی کنید.
+                            </li>
+
+                            <li>
+                                <strong>بله:</strong>
+                                برای راحتی شما، یک چت ایجاد و یک ربات پیکربندی
+                                می‌شود که از طریق آن تمام درخواست‌ها به‌طور
+                                خودکار به این چت ارسال می‌شود. شما برای مشاهده
+                                تمام پاسخ‌ها به این چت اضافه خواهید شد.
+                            </li>
+
+                            <li>
+                                <strong>SMS:</strong>
+                                وقتی ارسال اطلاعات از طریق SMS را فعال کنید،
+                                هر شخص به‌صورت یک پیام جداگانه برای شما پیامک
+                                ارسال می‌کند.
+                            </li>
+                        </ul>
+
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- QUESTION 04 -->
+
+            <div class="papion-faq__item">
+
+                <button
+                    class="papion-faq__question"
+                    type="button"
+                    aria-expanded="false"
+                >
+                    <span>چه تغییراتی را می‌توانم به‌صورت رایگان در طرح دعوت‌نامه‌ام انجام دهم؟</span>
+                    <span class="papion-faq__icon" aria-hidden="true">+</span>
+                </button>
+
+                <div class="papion-faq__answer">
+                    <div class="papion-faq__answer-inner">
+
+                        <ul>
+                            <li>تغییر متن در هر قسمت</li>
+                            <li>جایگزینی عکس</li>
+                            <li>جایگزینی ویدئو</li>
+                            <li>تغییر رنگ پس‌زمینه</li>
+                            <li>تغییر موسیقی و پخش خودکار</li>
+                            <li>تغییر یا حذف پالت رنگ لباس</li>
+                            <li>تغییر یا اضافه کردن سؤالات به پرسش‌نامه</li>
+                            <li>امکان حذف هر بخش به دلخواه وجود دارد.</li>
+                        </ul>
+
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- QUESTION 05 -->
+
+            <div class="papion-faq__item">
+
+                <button
+                    class="papion-faq__question"
+                    type="button"
+                    aria-expanded="false"
+                >
+                    <span>چه خدماتی شامل هزینه اضافی می‌شوند؟</span>
+                    <span class="papion-faq__icon" aria-hidden="true">+</span>
+                </button>
+
+                <div class="papion-faq__answer">
+                    <div class="papion-faq__answer-inner">
+
+                        <ul>
+                            <li>اضافه کردن یک بخش: ۳۵۰ هزار تومان</li>
+                            <li>
+                                دو یا چندزبانه شدن: هر زبان جدید ۱ میلیون تومان؛
+                                مثلاً فارسی و انگلیسی.
+                            </li>
+                            <li>
+                                 ایجاد لینک شخصی برای هر مهمان: ۱۵ هزار تومان به ازای هر لینک
+                            </li>
+                        </ul>
+
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- QUESTION 06 -->
+
+            <div class="papion-faq__item">
+
+                <button
+                    class="papion-faq__question"
+                    type="button"
+                    aria-expanded="false"
+                >
+                    <span>آیا با برگزارکنندگان همکاری می‌کنید؟</span>
+                    <span class="papion-faq__icon" aria-hidden="true">+</span>
+                </button>
+
+                <div class="papion-faq__answer">
+                    <div class="papion-faq__answer-inner">
+                        <p>
+                            ما همیشه از همکاری و ایجاد ارتباطات جدید خوشحال
+                            می‌شویم. لطفاً برای بحث درباره جزئیات همکاری با ما
+                            تماس بگیرید.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- QUESTION 07 -->
+
+            <div class="papion-faq__item">
+
+                <button
+                    class="papion-faq__question"
+                    type="button"
+                    aria-expanded="false"
+                >
+                    <span>تخفیف ها</span>
+                    <span class="papion-faq__icon" aria-hidden="true">+</span>
+                </button>
+
+                <div class="papion-faq__answer">
+                    <div class="papion-faq__answer-inner">
+                        <p>
+                            نام زوجی را که ما را به شما معرفی کرده‌اند، به همراه
+                            تاریخ مراسم خود اعلام کنید و برای اولین سفارش‌تان
+                            ۵۰۰ هزار تومان تخفیف بگیرید!
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================================
+     END PAPION FAQ SECTION
+========================================= -->
+
+<!-- 06. Testimonials -->
+<section class="papion-testimonials" id="testimonials">
+    <div class="papion-testimonials__container">
+
+        <div class="papion-testimonials__content">
+            <h2 class="papion-testimonials__title">
+                نظرات شما
+            </h2>
+
+            <p class="papion-testimonials__description">
+                اگر از خدمات ما استفاده کرده‌اید خوشحال می‌شویم نظرتان را با ما در میان بگذارید.
+            </p>
+
+            <a href="#" class="papion-testimonials__button">
+                ارسال نظر
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<!-- 07. About -->
+<section class="papion-about" id="about">
+    <div class="papion-about__container">
+
+        <!-- About Papion -->
+        <div class="papion-about__column papion-about__brand">
+
+            <h2 class="papion-about__title">
+                درباره پاپیون
+            </h2>
+
+            <p class="papion-about__text">
+                ما در پاپیون باور داریم که هر جشن، داستان منحصربه‌فرد خودش را دارد؛
+                داستانی که می‌تواند از همان لحظه دعوت مهمانان آغاز شود.
+            </p>
+
+            <p class="papion-about__text">
+                پاپیون با هدف خلق دعوت‌نامه‌های الکترونیکی زیبا و متفاوت شکل گرفته است.
+                ما تلاش می‌کنیم با ترکیب طراحی ظریف، سادگی و امکانات کاربردی،
+                تجربه‌ای دلنشین از دعوت مهمانان را برای شما فراهم کنیم.
+            </p>
+
+        </div>
+
+        <!-- Founder -->
+        <div class="papion-about__column papion-about__founder">
+
+            <h2 class="papion-about__title">
+                از زبان مؤسس
+            </h2>
+
+            <p class="papion-about__text">
+                من انیسه هستم؛ مؤسس پاپیون.
+                همیشه به زیبایی در سادگی، جزئیات ظریف و طراحی‌هایی
+                که حس خاصی را منتقل می‌کنند علاقه داشته‌ام.
+            </p>
+
+            <p class="papion-about__text">
+                پاپیون از علاقه من به طراحی و این باور شکل گرفت که
+                حتی کوچک‌ترین جزئیات یک مراسم هم می‌توانند به خاطره‌ای
+                ماندگار تبدیل شوند.
+            </p>
+
+            <p class="papion-about__text">
+                در پاپیون تلاش می‌کنم هر دعوت‌نامه را با دقت،
+                ظرافت و توجه به سلیقه هر زوج طراحی کنم.
+            </p>
+
+        </div>
+
+        <!-- Call To Action -->
+        <div class="papion-about__cta">
+
+            <p>
+                برای دریافت راهنمایی و ثبت سفارش، با ما در ارتباط باشید.
+            </p>
+
+            <a href="#" class="papion-about__cta-button" id="papion-about-contact">
+                ارتباط با ما
+            </a>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- 08. Footer -->
+<footer class="papion-footer">
+
+    <div class="papion-footer__container">
+
+        <!-- Brand - Right -->
+        <div class="papion-footer__brand">
+
+            <a href="#" class="papion-footer__logo">
+                <img src="logo/logo.png" alt="لوگوی پاپیون">
+            </a>
+
+            <p class="papion-footer__brand-text">
+                کارت دعوت آنلاین مناسب هر جشنی
+            </p>
+
+        </div>
+
+
+        <!-- Website Links -->
+        <div class="papion-footer__column">
+
+            <ul class="papion-footer__links">
+                <li><a href="#catalog">کاتالوگ</a></li>
+                <li><a href="#process">مراحل کار</a></li>
+                <li><a href="#faq">سوالات متداول</a></li>
+                <li><a href="#testimonials">نظرات شما</a></li>
+                <li><a href="#about">درباره ما</a></li>
+            </ul>
+
+        </div>
+
+
+        <!-- Services -->
+        <div class="papion-footer__column">
+
+            <ul class="papion-footer__links">
+                <li><a href="#">عروسی</a></li>
+                <li><a href="#">تولد</a></li>
+                <li><a href="#">مهمانی</a></li>
+                <li><a href="#">رویدادهای تجاری</a></li>
+                <li><a href="#">سایر</a></li>
+            </ul>
+
+        </div>
+
+
+        <!-- Contact - Left -->
+        <div class="papion-footer__contact">
+
+            <h3 class="papion-footer__heading">
+                اطلاعات تماس
+            </h3>
+
+            <p class="papion-footer__contact-item">
+                <span></span>
+                انیسه ارزانی
+            </p>
+
+            <p class="papion-footer__contact-item">
+                <span>شماره تماس:</span>
+                <a href="tel:+989045519153" dir="ltr">
+                    +989045519153
+                </a>
+            </p>
+
+            <p class="papion-footer__contact-item">
+                <span>ساعات کاری:</span>
+                ۷:۰۰ تا ۲۰:۰۰
+            </p>
+
+            <p class="papion-footer__contact-item">
+                همه‌روزه به‌جز جمعه‌ها
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- Footer Bottom -->
+    <div class="papion-footer__bottom">
+
+        <p>
+            © تمامی حقوق این وب‌سایت متعلق به پاپیون است.
+        </p>
+
+    </div>
+
+</footer>
+
+<!-- Main JavaScript -->
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
